@@ -231,21 +231,21 @@ export const projects = [
     featured: true,
     category: 'elearning',
     title: {
-      en: 'Moodle course',
-      de: 'Moodle-Kurs',
+      en: 'Writing Clear Business Emails',
+      de: 'Klare Business-E-Mails schreiben',
     },
     subtitle: {
       en: 'MoodleCloud LMS',
       de: 'MoodleCloud-LMS',
     },
     description: {
-      en: 'A Moodle course hosted on MoodleCloud. Display name pending confirmation (course page requires login).',
-      de: 'Ein Moodle-Kurs auf MoodleCloud. Anzeigename noch zu bestätigen (Kursseite erfordert Login).',
+      en: 'A public Moodle course on writing clear workplace emails — subject lines, openings, one clear request, tone, and closings — with lessons, a knowledge check, and a rewrite assignment.',
+      de: 'Öffentlicher Moodle-Kurs zum Schreiben klarer Business-E-Mails — Betreffzeilen, Einstiege, eine klare Bitte, Ton und Abschlüsse — mit Lektionen, Wissenscheck und einer Überarbeitungsaufgabe.',
     },
     tools: ['Moodle', 'MoodleCloud', 'LMS'],
     results: {
-      en: ['LMS-hosted delivery', 'MoodleCloud course space'],
-      de: ['LMS-gestützte Bereitstellung', 'MoodleCloud-Kursraum'],
+      en: ['Public MoodleCloud course', 'Lessons, knowledge check, and assignment'],
+      de: ['Öffentlicher MoodleCloud-Kurs', 'Lektionen, Wissenscheck und Aufgabe'],
     },
     link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
     image: '/images/proj-moodle-course.jpg',
