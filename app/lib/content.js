@@ -155,6 +155,30 @@ export const categories = [
 
 export const projects = [
   {
+    id: 'moodle-course',
+    featured: true,
+    category: 'elearning',
+    title: {
+      en: 'Moodle course',
+      de: 'Moodle-Kurs',
+    },
+    subtitle: {
+      en: 'MoodleCloud LMS',
+      de: 'MoodleCloud-LMS',
+    },
+    description: {
+      en: 'A Moodle course hosted on MoodleCloud. Display name pending confirmation (course page requires login).',
+      de: 'Ein Moodle-Kurs auf MoodleCloud. Anzeigename noch zu bestätigen (Kursseite erfordert Login).',
+    },
+    tools: ['Moodle', 'MoodleCloud', 'LMS'],
+    results: {
+      en: ['LMS-hosted delivery', 'MoodleCloud course space'],
+      de: ['LMS-gestützte Bereitstellung', 'MoodleCloud-Kursraum'],
+    },
+    link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
+    image: '/images/Instructional_Design_illustration.jpg',
+  },
+  {
     id: 'say-it-well',
     featured: true,
     category: 'microlearning',
