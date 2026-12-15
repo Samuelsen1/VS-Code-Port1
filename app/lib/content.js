@@ -176,7 +176,7 @@ export const projects = [
       de: ['LMS-gestützte Bereitstellung', 'MoodleCloud-Kursraum'],
     },
     link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
-    image: '/images/Instructional_Design_illustration.jpg',
+    image: '/images/proj-moodle-course.jpg',
   },
   {
     id: 'say-it-well',
