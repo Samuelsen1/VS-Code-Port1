@@ -154,31 +154,7 @@ export const categories = [
 ];
 
 export const projects = [
-  {
-    id: 'moodle-course',
-    featured: true,
-    category: 'elearning',
-    title: {
-      en: 'Moodle course',
-      de: 'Moodle-Kurs',
-    },
-    subtitle: {
-      en: 'MoodleCloud LMS',
-      de: 'MoodleCloud-LMS',
-    },
-    description: {
-      en: 'A Moodle course hosted on MoodleCloud. Display name pending confirmation (course page requires login).',
-      de: 'Ein Moodle-Kurs auf MoodleCloud. Anzeigename noch zu bestätigen (Kursseite erfordert Login).',
-    },
-    tools: ['Moodle', 'MoodleCloud', 'LMS'],
-    results: {
-      en: ['LMS-hosted delivery', 'MoodleCloud course space'],
-      de: ['LMS-gestützte Bereitstellung', 'MoodleCloud-Kursraum'],
-    },
-    link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
-    image: '/images/Instructional_Design_illustration.jpg',
-  },
-  {
+{
     id: 'say-it-well',
     featured: true,
     category: 'microlearning',
@@ -202,55 +178,7 @@ export const projects = [
     link: 'https://say-it-well-hear-it-well.vercel.app/',
     image: '/images/proj-say-it-well.jpg?v=3',
   },
-  {
-    id: 'ai-literacy',
-    featured: true,
-    category: 'microlearning',
-    title: {
-      en: 'AI Literacy for Non-Technical Employees',
-      de: 'KI-Kompetenz für nicht-technische Mitarbeitende',
-    },
-    subtitle: {
-      en: 'Interactive video microlearning',
-      de: 'Interaktives Video-Microlearning',
-    },
-    description: {
-      en: 'Explore how AI supports everyday workplace tasks, and why human judgment and careful review still matter.',
-      de: 'Wie KI alltägliche Arbeitsaufgaben unterstützt, und warum menschliches Urteil und Prüfung unverzichtbar bleiben.',
-    },
-    tools: ['Interactive Video', 'Synthesia', 'Articulate Rise', 'Premiere Pro', 'Canva'],
-    results: {
-      en: ['Workplace AI literacy', 'Interactive video practice', 'Responsible use habits'],
-      de: ['KI-Kompetenz am Arbeitsplatz', 'Interaktives Videolernen', 'Verantwortungsvoller Umgang'],
-    },
-    link: 'https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db',
-    image: '/images/proj-ai-literacy.jpg',
-  },
-  {
-    id: 'sam',
-    featured: true,
-    category: 'microlearning',
-    title: {
-      en: 'SAM for Instructional Designers',
-      de: 'SAM für Instruktionsdesigner',
-    },
-    subtitle: {
-      en: 'Microlearning',
-      de: 'Microlearning',
-    },
-    description: {
-      en: 'Follow Maya as she turns a 60-slide data privacy deck into e-learning with the SAM model.',
-      de: 'Begleiten Sie Maya, wie sie eine 60-seitige Datenschutz-Präsentation mit dem SAM-Modell in E-Learning verwandelt.',
-    },
-    tools: ['Scenario-Based Learning', 'Articulate Rise', 'Synthesia'],
-    results: {
-      en: ['SAM in practice', 'Scenario decisions', 'Iterative prototyping'],
-      de: ['SAM in der Praxis', 'Szenario-Entscheidungen', 'Iteratives Prototyping'],
-    },
-    link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
-    image: '/images/proj-sam.jpg',
-  },
-  {
+{
     id: 'cyber',
     featured: true,
     category: 'elearning',
@@ -274,7 +202,79 @@ export const projects = [
     link: 'https://charming-sprinkles-d9df51.netlify.app/',
     image: '/images/proj-cyber.jpg',
   },
-  {
+{
+    id: 'ai-literacy',
+    featured: true,
+    category: 'microlearning',
+    title: {
+      en: 'AI Literacy for Non-Technical Employees',
+      de: 'KI-Kompetenz für nicht-technische Mitarbeitende',
+    },
+    subtitle: {
+      en: 'Interactive video microlearning',
+      de: 'Interaktives Video-Microlearning',
+    },
+    description: {
+      en: 'Explore how AI supports everyday workplace tasks, and why human judgment and careful review still matter.',
+      de: 'Wie KI alltägliche Arbeitsaufgaben unterstützt, und warum menschliches Urteil und Prüfung unverzichtbar bleiben.',
+    },
+    tools: ['Interactive Video', 'Synthesia', 'Articulate Rise', 'Premiere Pro', 'Canva'],
+    results: {
+      en: ['Workplace AI literacy', 'Interactive video practice', 'Responsible use habits'],
+      de: ['KI-Kompetenz am Arbeitsplatz', 'Interaktives Videolernen', 'Verantwortungsvoller Umgang'],
+    },
+    link: 'https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db',
+    image: '/images/proj-ai-literacy.jpg',
+  },
+{
+    id: 'moodle-course',
+    featured: true,
+    category: 'elearning',
+    title: {
+      en: 'Moodle course',
+      de: 'Moodle-Kurs',
+    },
+    subtitle: {
+      en: 'MoodleCloud LMS',
+      de: 'MoodleCloud-LMS',
+    },
+    description: {
+      en: 'A Moodle course hosted on MoodleCloud. Display name pending confirmation (course page requires login).',
+      de: 'Ein Moodle-Kurs auf MoodleCloud. Anzeigename noch zu bestätigen (Kursseite erfordert Login).',
+    },
+    tools: ['Moodle', 'MoodleCloud', 'LMS'],
+    results: {
+      en: ['LMS-hosted delivery', 'MoodleCloud course space'],
+      de: ['LMS-gestützte Bereitstellung', 'MoodleCloud-Kursraum'],
+    },
+    link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
+    image: '/images/proj-moodle-course.jpg',
+  },
+{
+    id: 'sam',
+    featured: true,
+    category: 'microlearning',
+    title: {
+      en: 'SAM for Instructional Designers',
+      de: 'SAM für Instruktionsdesigner',
+    },
+    subtitle: {
+      en: 'Microlearning',
+      de: 'Microlearning',
+    },
+    description: {
+      en: 'Follow Maya as she turns a 60-slide data privacy deck into e-learning with the SAM model.',
+      de: 'Begleiten Sie Maya, wie sie eine 60-seitige Datenschutz-Präsentation mit dem SAM-Modell in E-Learning verwandelt.',
+    },
+    tools: ['Scenario-Based Learning', 'Articulate Rise', 'Synthesia'],
+    results: {
+      en: ['SAM in practice', 'Scenario decisions', 'Iterative prototyping'],
+      de: ['SAM in der Praxis', 'Szenario-Entscheidungen', 'Iteratives Prototyping'],
+    },
+    link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
+    image: '/images/proj-sam.jpg',
+  },
+{
     id: 'climate',
     featured: true,
     category: 'elearning',
@@ -298,7 +298,7 @@ export const projects = [
     link: 'https://spectacular-dango-d6bec1.netlify.app/#/',
     image: '/images/proj-climate.jpg',
   },
-  {
+{
     id: 'controllers',
     featured: true,
     category: 'medical',
@@ -323,7 +323,7 @@ export const projects = [
     requestOnly: true,
     image: '/images/proj-draeger-controllers.jpg',
   },
-  {
+{
     id: 'xam',
     featured: false,
     category: 'medical',
@@ -348,7 +348,7 @@ export const projects = [
     requestOnly: true,
     image: '/images/proj-draeger-gas.jpg',
   },
-  {
+{
     id: 'vacuum',
     featured: false,
     category: 'medical',
@@ -373,7 +373,7 @@ export const projects = [
     requestOnly: true,
     image: '/images/proj-draeger-vacuum.jpg',
   },
-  {
+{
     id: 'general-ai',
     featured: true,
     category: 'creative',
@@ -397,7 +397,7 @@ export const projects = [
     link: 'https://general-ai-wheat.vercel.app',
     image: '/images/proj-general-ai.jpg',
   },
-  {
+{
     id: 'sstudio',
     featured: false,
     category: 'creative',
@@ -422,7 +422,7 @@ export const projects = [
     gallery: ['/images/s-studio-1.jpg', '/images/s-studio-2.jpg'],
     image: '/images/proj-sstudio.jpg',
   },
-  {
+{
     id: 'kb-llm',
     featured: false,
     category: 'knowledge',
@@ -446,7 +446,7 @@ export const projects = [
     link: 'https://www.notion.so/Instructional-Design-Portfolio-Opoku-Samuel-1d4f017e613b8029b616c5b6d1fd784d?source=copy_link',
     image: '/images/proj-kb-llm.jpg',
   },
-  {
+{
     id: 'kb-climate',
     featured: false,
     category: 'knowledge',
@@ -470,7 +470,7 @@ export const projects = [
     link: 'https://www.notion.so/Combating-Climate-Change-A-Collective-Responsibility-284f017e613b80acb039d4ca5425349f?source=copy_link',
     image: '/images/proj-kb-climate.jpg',
   },
-  {
+{
     id: 'techdocs',
     featured: false,
     category: 'tech',
@@ -494,7 +494,7 @@ export const projects = [
     link: 'https://github.com/Samuelsen1/Sample-2',
     image: '/images/proj-techdocs.jpg',
   },
-  {
+{
     id: 'welth',
     featured: false,
     category: 'tech',
@@ -517,7 +517,7 @@ export const projects = [
     },
     link: 'https://github.com/Samuelsen1/Tech-Writing-Samples',
     image: '/images/proj-welth.jpg',
-  },
+  }
 ];
 
 export const experience = [
