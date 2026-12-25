@@ -2,7 +2,7 @@
 
 import React, { useEffect } from 'react';
 import Link from 'next/link';
-import { Mail, Phone, Linkedin, Globe, MapPin, ArrowLeft, Download, ExternalLink } from 'lucide-react';
+import { Mail, Phone, Linkedin, Globe, MapPin, ArrowLeft, Download, ExternalLink, Github } from 'lucide-react';
 import { useLanguage } from '../lib/LanguageContext';
 
 export default function DigitalLearningCV() {
@@ -18,10 +18,10 @@ export default function DigitalLearningCV() {
 
   const t = {
     en: {
-      subtitle: 'Digital Learning Designer | Professional Website',
+      subtitle: 'Digital Learning Designer | Portfolio Website',
       summary: 'PROFESSIONAL SUMMARY',
       summaryText:
-        'Digital Learning Designer combining instructional design theory and practice. Master\'s in Media Studies and Bachelor\'s in Education. Develops accessible, learner-centred learning experiences using Articulate 360, Adobe Creative Suite, AI tools, and LMS platforms, with experience in medtech and art/cultural sectors.',
+        'Digital learning designer who builds scenario-based, video-led e-learning from storyboard to finished SCORM package. Delivered 14 projects in six months at Dräger (medical and safety training) and now develops microlearning modules for Node Center in Berlin. Works in Articulate 360, Premiere Pro and Moodle, uses AI tools to speed up translation and review, and holds a B.Ed. and an M.A. in Media Studies.',
       skills: 'SKILLS & COMPETENCIES',
       tools: 'TOOLS & TECHNOLOGIES',
       experience: 'PROFESSIONAL EXPERIENCE',
@@ -33,24 +33,23 @@ export default function DigitalLearningCV() {
       german: 'German',
       akan: 'Akan',
       native: 'Native / Bilingual',
-      intermediate: 'B1 (Intermediate)',
-      gradeMaster: 'Grade: 2.3 | Gut',
-      gradeBachelor: 'Grade: 1.4 | First Class Honours',
+      intermediate: 'B1',
+      gradeMaster: 'Grade: Gut',
+      gradeBachelor: 'Grade: First Class Honours',
       linkedIn: 'LinkedIn Profile',
-      website: 'Professional Website',
+      github: 'GitHub',
+      website: 'Portfolio Website',
       backToPortfolio: 'Back to portfolio',
       downloadPdf: 'Download PDF',
       microlearningProjects: 'Microlearning Projects',
       eLearningProjects: 'E-Learning Projects',
-      professionalProjects: 'Professional Projects',
-      onRequest: 'Available on request',
       openCourse: 'Open course',
     },
     de: {
-      subtitle: 'Digital Learning Designer | Professionelle Website',
+      subtitle: 'Digital Learning Designer | Portfolio-Website',
       summary: 'BERUFLICHE ZUSAMMENFASSUNG',
       summaryText:
-        'Digital Learning Designer mit Verbindung von Instruktionsdesign-Theorie und -Praxis. Master in Medienwissenschaften und Bachelor in Pädagogik. Entwickelt barrierefreie, lernerzentrierte Lernerfahrungen mit Articulate 360, Adobe Creative Suite, KI-Tools und LMS, mit Erfahrung in Medtech und Kunst-/Kultursektor.',
+        'Digital Learning Designer, der szenariobasierte, videogestützte E-Learnings vom Storyboard bis zum fertigen SCORM-Paket entwickelt. Lieferte in sechs Monaten 14 Projekte bei Dräger (Medizin- und Sicherheitsschulungen) und entwickelt derzeit Microlearning-Module für Node Center in Berlin. Arbeitet mit Articulate 360, Premiere Pro und Moodle, nutzt KI-Tools zur Beschleunigung von Übersetzung und Review und hat einen B.Ed. sowie einen M.A. in Medienwissenschaften.',
       skills: 'FÄHIGKEITEN & KOMPETENZEN',
       tools: 'TOOLS & TECHNOLOGIEN',
       experience: 'BERUFSERFAHRUNG',
@@ -62,17 +61,16 @@ export default function DigitalLearningCV() {
       german: 'Deutsch',
       akan: 'Akan',
       native: 'Muttersprache / Zweisprachig',
-      intermediate: 'B1 (Mittelstufe)',
-      gradeMaster: 'Note: 2,3 | Gut',
-      gradeBachelor: 'Note: 1,4 | First Class Honours',
+      intermediate: 'B1',
+      gradeMaster: 'Note: Gut',
+      gradeBachelor: 'Note: First Class Honours',
       linkedIn: 'LinkedIn-Profil',
-      website: 'Professionelle Website',
+      github: 'GitHub',
+      website: 'Portfolio-Website',
       backToPortfolio: 'Zurück zum Portfolio',
       downloadPdf: 'PDF herunterladen',
       microlearningProjects: 'Microlearning-Projekte',
       eLearningProjects: 'E-Learning-Projekte',
-      professionalProjects: 'Berufliche Projekte',
-      onRequest: 'Auf Anfrage verfügbar',
       openCourse: 'Kurs öffnen',
     },
   };
@@ -82,70 +80,72 @@ export default function DigitalLearningCV() {
       microlearning: [
         {
           title:
-            'Say It Well, Hear It Well: Feedback at Work: A custom-authored SCORM microlearning on giving and receiving feedback, with switchable English/German, a live AI practice scenario, and a final assessment',
+            'Say It Well, Hear It Well: Feedback at Work: Custom SCORM | Interactive video on workplace feedback, with EN/DE language switch and a live AI feature',
           link: 'https://say-it-well-hear-it-well.vercel.app/',
         },
         {
           title:
-            'AI Literacy for Non-Technical Employees — 7-minute interactive video on using AI for work tasks and reviewing outputs with human judgment',
+            'AI Literacy for Non-Technical Employees: Articulate Rise | Interactive video on using AI for work tasks and reviewing outputs with human judgment',
           link: 'https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db',
         },
         {
           title:
-            'Successive Approximation Model (SAM) for Instructional Designers — Scenario-based module applying SAM phases to turn a slide deck into e-learning',
+            'Successive Approximation Model (SAM) for Instructional Designers: Articulate Rise | Scenario-based module applying SAM phases to turn a slide deck into e-learning',
           link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
+        },
+        {
+          title:
+            'Writing Clear Business Email: Moodle | Interactive Moodle course on professional email writing with H5P activities',
+          link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
         },
       ],
       eLearning: [
         {
           title:
-            'Cybersecurity Essentials for Every Employee — Phishing, passwords, MFA, data handling, incident reporting',
+            'Cybersecurity Essentials for Every Employee: Articulate Rise | Phishing, passwords, MFA, data handling, incident reporting',
           link: 'https://charming-sprinkles-d9df51.netlify.app/',
         },
         {
           title:
-            'Combating Climate Change: A Collective Responsibility — Causes, impacts, and actions for individuals, organisations, and citizens',
+            'Combating Climate Change: A Collective Responsibility: Articulate Rise | Causes, impacts, and actions for individuals, organisations, and citizens',
           link: 'https://spectacular-dango-d6bec1.netlify.app/#/',
         },
-      ],
-      professional: [
-        { title: 'Dräger: Product and sales training modules for medical systems' },
-        { title: 'Node Center: E-learning modules for curatorial staff' },
       ],
     },
     de: {
       microlearning: [
         {
           title:
-            'Say It Well, Hear It Well: Feedback at Work: Eigenes SCORM-Microlearning zu Feedback geben und annehmen, mit umschaltbarem Englisch/Deutsch, Live-KI-Übungsszenario und abschließendem Assessment',
+            'Say It Well, Hear It Well: Feedback at Work: Eigenes SCORM | Interaktives Video zu Feedback am Arbeitsplatz, mit EN/DE-Sprachumschaltung und Live-KI-Funktion',
           link: 'https://say-it-well-hear-it-well.vercel.app/',
         },
         {
           title:
-            'KI-Kompetenz für nicht-technische Mitarbeitende — 7-minütiges interaktives Video zu KI bei Arbeitsaufgaben und menschlicher Prüfung',
+            'KI-Kompetenz für nicht-technische Mitarbeitende: Articulate Rise | Interaktives Video zu KI bei Arbeitsaufgaben und menschlicher Prüfung der Ergebnisse',
           link: 'https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db',
         },
         {
           title:
-            'SAM für Instruktionsdesigner — Szenario-Modul zu SAM-Phasen: eine Präsentation wird zu E-Learning',
+            'Successive Approximation Model (SAM) für Instruktionsdesigner: Articulate Rise | Szenario-Modul zu SAM-Phasen: eine Präsentation wird zu E-Learning',
           link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
+        },
+        {
+          title:
+            'Klare Business-E-Mails schreiben: Moodle | Interaktiver Moodle-Kurs zu professionellem E-Mail-Schreiben mit H5P-Aktivitäten',
+          link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
         },
       ],
       eLearning: [
         {
           title:
-            'Cybersicherheit für alle Mitarbeitenden — Phishing, Passwörter, MFA, Datenumgang, Meldewege',
+            'Cybersicherheit für alle Mitarbeitenden: Articulate Rise | Phishing, Passwörter, MFA, Datenumgang, Meldewege',
           link: 'https://charming-sprinkles-d9df51.netlify.app/',
         },
         {
           title:
-            'Klimawandel bekämpfen: Eine kollektive Verantwortung — Ursachen, Auswirkungen und Handlungen für Einzelne, Organisationen und Bürger:innen',
+            'Klimawandel bekämpfen: Eine kollektive Verantwortung: Articulate Rise | Ursachen, Auswirkungen und Handlungen für Einzelne, Organisationen und Bürger:innen',
           link: 'https://spectacular-dango-d6bec1.netlify.app/#/',
         },
-      ],
-      professional: [
-        { title: 'Dräger: Produkt- und Vertriebsschulungen für Medizintechniksysteme' },
-        { title: 'Node Center: E-Learning-Module für kuratorische Teams' },
       ],
     },
   };
@@ -193,6 +193,12 @@ export default function DigitalLearningCV() {
             <div className="flex items-center gap-1">
               <Mail className="w-4 h-4" />
               <span>gideonsammysen@gmail.com</span>
+            </div>
+            <div className="flex items-center gap-1">
+              <Github className="w-4 h-4" />
+              <a href="https://github.com/Samuelsen1" target="_blank" rel="noopener noreferrer">
+                {lang.github}
+              </a>
             </div>
             <div className="flex items-center gap-1">
               <Linkedin className="w-4 h-4" />
@@ -245,7 +251,7 @@ export default function DigitalLearningCV() {
             </p>
             <p>
               <span className="font-semibold">{language === 'de' ? 'Web & Entwicklung:' : 'Web & Development:'}</span>{' '}
-              HTML | CSS | Markdown | API Integration | Prompt Coding
+              GitHub | Cursor | Copilot | Claude | HTML | CSS | Markdown | API Integration | Prompt Coding
             </p>
             <p>
               <span className="font-semibold">{language === 'de' ? 'Produktivität:' : 'Productivity & Collaboration:'}</span>{' '}
@@ -309,7 +315,7 @@ export default function DigitalLearningCV() {
             <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2 gap-1">
               <div>
                 <h3 className="font-bold text-gray-800">
-                  {language === 'de' ? 'Instructional Designer (Freelance)' : 'Instructional Designer (Freelance)'}
+                  Instructional Designer (Freelance)
                 </h3>
                 <p className="text-gray-600 italic">Node Center for Curatorial Studies, Berlin</p>
               </div>
@@ -319,26 +325,26 @@ export default function DigitalLearningCV() {
               <li>
                 •{' '}
                 {language === 'de'
-                  ? 'Übersetzt Fachinput in strukturierte, lernfreundliche Inhalte und wendet Instruktionsdesign-Prinzipien auf ein spezialisiertes, nicht-technisches Publikum an'
-                  : 'Translates subject-matter input into structured, learner-friendly content, applying instructional design principles to a specialist, non-technical audience'}
+                  ? 'Entwickelte 10+ Microlearning-Module (je etwa 15 Minuten) in Articulate Rise für kuratorische Teams zu Fachthemen wie Ausstellungspraxis und Kunstförderung'
+                  : 'Designed and developed 10+ microlearning modules (about 15 minutes each) in Articulate Rise for curatorial staff on specialist topics such as exhibition practice and arts funding'}
               </li>
               <li>
                 •{' '}
                 {language === 'de'
-                  ? 'Konzipiert und entwickelt interaktive und szenariobasierte E-Learning-Module in Articulate Rise für Museum- und Kuratoren-Teams'
-                  : 'Designs and develops interactive and scenario-based e-learning modules in Articulate Rise for museum and curatorial staff'}
+                  ? 'Wertet Aufnahmen, Transkripte und Präsentationen aus, identifiziert Themen und ergänzt kurze Recherche, um strukturierte Module mit klaren Outcomes und abgestimmten Assessments zu erstellen'
+                  : 'Review recordings, transcripts, and presentations, identify topics, and add short research to build structured modules with clear outcomes and aligned assessments'}
               </li>
               <li>
                 •{' '}
                 {language === 'de'
-                  ? 'Entwirft formative und summative Assessments, inklusive Quizzes und Übungsaufgaben, ausgerichtet auf Lernziele'
-                  : 'Designs formative and summative assessments, including quizzes and practice tasks, that are aligned to learning objectives'}
+                  ? 'Erstellt szenariobasierte Aktivitäten, Wissenschecks, Infografiken und Checklisten sowie individuelle Interaktionen mit KI-gestütztem Prompt-Coding'
+                  : 'Build scenario-based activities, knowledge checks, infographics, and checklists, plus custom interactions coded for individual courses using AI-assisted (prompt) coding'}
               </li>
               <li>
                 •{' '}
                 {language === 'de'
-                  ? 'Steuert iterative Stakeholder-Review-Zyklen und übersetzt Feedback in verfeinerten Ton, Struktur und visuelles Design'
-                  : 'Manages iterative stakeholder review cycles, translating feedback into refined tone, structure, and visual design'}
+                  ? 'Prüft die inhaltliche Genauigkeit gegen Quellen mit KI-gestütztem Lektorat und führt iterative Review-Zyklen mit der Direktion und Fachexpert:innen durch'
+                  : 'Verify content accuracy against source materials using AI-assisted proofreading, and run iterative review cycles with the Director and SMEs'}
               </li>
             </ul>
           </div>
@@ -442,7 +448,6 @@ export default function DigitalLearningCV() {
             {[
               { heading: lang.microlearningProjects, items: portfolioLang.microlearning },
               { heading: lang.eLearningProjects, items: portfolioLang.eLearning },
-              { heading: lang.professionalProjects, items: portfolioLang.professional },
             ].map((group) => (
               <div key={group.heading}>
                 <p className="font-semibold text-gray-800">{group.heading}:</p>
@@ -463,9 +468,7 @@ export default function DigitalLearningCV() {
                             <ExternalLink className="w-3 h-3" aria-hidden="true" />
                           </a>
                         </>
-                      ) : (
-                        <span className="text-gray-500"> ({lang.onRequest})</span>
-                      )}
+                      ) : null}
                     </li>
                   ))}
                 </ul>

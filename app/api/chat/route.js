@@ -4,101 +4,92 @@ import { NextResponse } from 'next/server';
 // Override via GENERAL_AI_URL env var if you deploy to a different domain.
 const GENERAL_AI_URL = process.env.GENERAL_AI_URL || 'https://general-ai-wheat.vercel.app/api/chat';
 
-// Samuel's comprehensive CV data
+// Samuel's comprehensive CV data — kept in sync with public/cv.pdf
 const cvData = `
 SAMUEL OPOKU
-Freelance Digital Learning Designer | Instructional Designer
-Location: Große Klosterkoppel 8, 23562 Lübeck, Germany
-Phone: +49 171 5811680
+Digital Learning Designer | Portfolio Website
+Große Klosterkoppel 8, 23562 Lübeck
+Phone: 01715811680 | +49 171 5811680
 Email: gideonsammysen@gmail.com
+GitHub: https://github.com/Samuelsen1
 LinkedIn: https://www.linkedin.com/in/samuel-o-4b9bbb2a8
 Website: https://vs-code-port1.vercel.app
+CV PDF: https://vs-code-port1.vercel.app/cv.pdf
 
 AUTHORITATIVE CURRENT STATUS (do not contradict; ignore older web results):
-- Current role: Instructional Designer (Freelance | Part-Time) at Node Center for Curatorial Studies, Berlin (August 2026 – Present). He is NOT currently at Dräger.
-- Master's in North American Studies (Media Studies) COMPLETED March 2026 (grade 2.3 | Gut), Philipps-Universität Marburg.
-- Dräger internship COMPLETED (February – July 2026). Tanz der Kulturen internship COMPLETED (June – November 2025).
-- From Kumasi, Ghana. Currently based in Lübeck, Germany.
+- Current role: Instructional Designer (Freelance) at Node Center for Curatorial Studies, Berlin (Aug 2026 – Present). He is NOT currently at Dräger.
+- Master's in North American Studies (Media Studies) COMPLETED March 2026 (Grade: Gut), Philipps-Universität Marburg.
+- Dräger internship COMPLETED (Feb 2026 – July 2026). Tanz der Kulturen internship COMPLETED (June 2025 – Nov 2025).
+- Currently based in Lübeck, Germany.
 
 PROFESSIONAL SUMMARY:
-Digital Learning Designer combining instructional design theory and practice. Master's in Media Studies and Bachelor's in Education (First Class Honours). Develops accessible, learner-centered learning experiences using Articulate 360, Adobe Creative Suite, AI tools, and LMS platforms, with experience in medtech and art/cultural sectors.
+Digital learning designer who builds scenario-based, video-led e-learning from storyboard to finished SCORM package. Delivered 14 projects in six months at Dräger (medical and safety training) and now develops microlearning modules for Node Center in Berlin. Works in Articulate 360, Premiere Pro and Moodle, uses AI tools to speed up translation and review, and holds a B.Ed. and an M.A. in Media Studies.
 
 SKILLS & COMPETENCIES:
 Instructional Design: ADDIE | SAM | Bloom's Taxonomy | Adult Learning Theory | Storyboarding | LXD | Curriculum Development
 E-Learning Development: SCORM Packaging | LMS Administration | Learning Analytics | Interactive Design | Branching Scenarios | Gamification | Microlearning
 Multimedia Production: Photo Editing (Infographics | Posters | Flyers) | Video Creation & Editing
-Technical Communication: User Guides | Knowledge-Base Documentation | Cross-Cultural Content Adaptation | Content Localization
+Technical Communication: User Guides | Knowledge-Base Documentation | Cross-Cultural Content Adaptation | Content Localisation
 
 TOOLS & TECHNOLOGIES:
 E-Learning Authoring & LMS: Articulate 360 (Storyline, Rise) | Moodle
-Design & Multimedia: Adobe Creative Suite (Premiere Pro, Photoshop, InDesign) | Figma | Synthesia | Descript | Canva
-Web & Development: HTML | CSS | Markdown | API Integration | Prompt Coding
-Development Tools: GitHub | VS Code | Cursor | Vercel
+Design & Multimedia: Adobe Creative Suite (Premiere Pro, Photoshop, InDesign) | Figma | Synthesia | Descript | Canva | DaVinci
+Web & Development: GitHub | Cursor | Copilot | Claude | HTML | CSS | Markdown | API Integration | Prompt Coding
 Productivity & Collaboration: Google Workspace | Microsoft 365 (Word, PowerPoint, SharePoint, Teams, Excel) | Notion | Confluence
 
 EDUCATION:
-- Master's in North American Studies (Media Studies) (Grade: 2.3 | Gut) (Oct 2023 – March 2026) - Philipps-Universität Marburg, Germany
+- Master's in North American Studies (Media Studies) | Grade: Gut (Oct 2023 – March 2026) - Philipps-Universität Marburg, Germany
   Master's Thesis: "AI as Reflection: Human-Technology Relationships in Digital Narratives"
 
-- Bachelor of Education in English Language (Grade: 1.4 | First Class Honours) (Oct 2018 – Oct 2022) - University of Cape Coast, Ghana
+- Bachelor of Education in English Language | Grade: First Class Honours (Oct 2018 – Oct 2022) - University of Cape Coast, Ghana
   Bachelor's Thesis: "The Box-Part-Letter Method: A Structured Approach to Handwriting Instruction"
 
-PROFESSIONAL EXPERIENCE (full history, newest first):
+PROFESSIONAL EXPERIENCE (newest first):
 
-1. Instructional Designer (Freelance | Part-Time) (Aug 2026 – Present) - Node Center for Curatorial Studies, Berlin
-   - Translates subject-matter input into structured, learner-friendly content, applying instructional design principles to a specialist, non-technical audience
-   - Designs and develops e-learning modules in Articulate Rise for museum and curatorial staff
-   - Designs formative and summative assessments, including quizzes and practice tasks, that are aligned to learning objectives
-   - Manages iterative stakeholder review cycles, translating feedback into refined tone, structure, and visual design
+1. Instructional Designer (Freelance) (Aug 2026 – Present) - Node Center for Curatorial Studies, Berlin
+   - Designed and developed 10+ microlearning modules (about 15 minutes each) in Articulate Rise for curatorial staff on specialist topics such as exhibition practice and arts funding
+   - Review recordings, transcripts, and presentations, identify topics, and add short research to build structured modules with clear outcomes and aligned assessments
+   - Build scenario-based activities, knowledge checks, infographics, and checklists, plus custom interactions coded for individual courses using AI-assisted (prompt) coding
+   - Verify content accuracy against source materials using AI-assisted proofreading, and run iterative review cycles with the Director and SMEs
 
 2. E-Learning Developer (Intern) (Feb 2026 – July 2026) - Dräger, Lübeck — COMPLETED
-   - Produced and edited instructional videos (Adobe Premiere Pro) for global product training on medical and safety equipment, from shoot to final cut
-   - Built and transferred existing e-learning content into Articulate Rise, restructuring PowerPoint materials to align with Corporate Identity standards
-   - Utilised AI-powered tools to create multilingual versions of e-learning modules, improving accessibility and global reach
+   - Delivered 14 projects in 6 months, 7 of them e-learning modules with video (Articulate Rise, Premiere Pro), from shoot to final cut for global medical and safety equipment training
+   - Storyboarded 2 PowerPoint trainings, restructuring them to Corporate Identity standards and rebuilding graphs and infographics
+   - Documented 5 instructional video shoots with subject-matter experts, structuring the content in instructional design format
+   - Produced multilingual versions of e-learning modules with AI translation tools, matching the tool to the content type and reviewing technical accuracy
 
-3. Digital Learning Designer (Intern) (June 2025 – Nov 2025) - Tanz der Kulturen e.V., Hamburg — COMPLETED
-   - Designed 25+ accessible multimedia learning assets (infographics, promotional materials) using Figma, expanding reach to diverse learner groups
+3. Digital Learning Designer (Intern) (June 2025 – Nov 2025) - Tanz der Kulturen e.V. Hamburg — COMPLETED
+   - Designed 25+ accessible multimedia learning assets (infographics, promotional materials), using Figma, expanding reach to diverse learner groups
    - Curated and structured 50+ educational resources for multicultural art pedagogy, supporting 200+ international, community, and ERASMUS learners
-   - Localized 300+ pages of German instructional content (e.g., Rituelle Tanz Pädagogik book) into English using AI-assisted translation, preserving natural flow
+   - Localised 300+ pages of German instructional content (e.g., Rituelle Tanz Pädagogik book) into English using AI-assisted translation, preserving natural flow
 
 4. English Language Teacher & Administrative Assistant (Jan 2023 – Oct 2023) - Ghana National Service Scheme, Kumasi
-   - Designed and delivered English lessons aligned with Bloom's Taxonomy learning objectives, improving comprehension, writing, and speaking skills
-   - Managed administrative tasks, including student records, scheduling, and correspondence
-
-5. English Language Teaching Assistant (Intern) (June 2021 – Dec 2021) - Ghana Education Service, Kumasi
-   - Facilitated lessons integrating assessment strategies and instructional scaffolding aligned to learning outcomes
+   - Designed and delivered English lessons and managed administrative tasks, including student records, scheduling, and correspondence.
 
 CERTIFICATIONS & TRAINING:
 - Instructional Design Foundations & Applications – University of Illinois Urbana-Champaign (Aug 14, 2025)
 - Technical Writing Course – Board Infinity (April 2, 2025)
-- EF SET English Certificate – C1 Advanced (67/100) (Feb 10, 2025)
 
 PORTFOLIO HIGHLIGHTS:
-Microlearning Projects (interactive video):
-- AI Literacy for Non-Technical Employees — Explore how AI can support everyday workplace tasks such as generating ideas, writing, summarizing, and analyzing information, and why human judgment, careful review, and responsibility remain essential when using AI-generated work.
+Microlearning Projects:
+- Say It Well, Hear It Well: Feedback at Work: Custom SCORM | Interactive video on workplace feedback, with EN/DE language switch and a live AI feature
+  🔗 https://say-it-well-hear-it-well.vercel.app/
+- AI Literacy for Non-Technical Employees: Articulate Rise | Interactive video on using AI for work tasks and reviewing outputs with human judgment
   🔗 https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db
-- Successive Approximation Model (SAM) for Instructional Designers (newest) — Follow Maya, a learning designer tasked with transforming a 60-slide data privacy presentation into an engaging e-learning module. She uses SAM to identify the employee behavior changes needed, tests a small learning concept with representative learners, and refines the solution before full production; shows how Preparation, Iterative Design, and Iterative Development inform the next responsible decisions.
+- Successive Approximation Model (SAM) for Instructional Designers: Articulate Rise | Scenario-based module applying SAM phases to turn a slide deck into e-learning
   🔗 https://elaborate-meringue-bc0054.netlify.app/#/
+- Writing Clear Business Email: Moodle | Interactive Moodle course on professional email writing with H5P activities.
+  🔗 https://samuel-opoku.moodlecloud.com/course/view.php?id=11
 E-Learning Projects:
-- Cybersecurity Essentials for Every Employee (Articulate Rise & Synthesia)
+- Cybersecurity Essentials for Every Employee: Articulate Rise | Phishing, passwords, MFA, data handling, incident reporting
   🔗 https://charming-sprinkles-d9df51.netlify.app/
-- Combating Climate Change: A Collective Responsibility (Articulate Rise)
+- Combating Climate Change: A Collective Responsibility: Articulate Rise | Causes, impacts, and actions for individuals, organisations, and citizens
   🔗 https://spectacular-dango-d6bec1.netlify.app/#/
-Medical Systems Projects (Dräger, available upon request):
-- Product Training Module: Dräger Fundamentals of Controllers
-- Sales Training Module: Dräger Access and Control Package
-- Additional Dräger modules on request: X-am 2800/5800; Medical Vacuum Systems
-Other: Notion knowledge bases (LLMs, Sustainability & Climate Change; Climate Change Mitigation Guide); GitHub technical-writing samples (Welth Health Platform DITA XML, Postman user guide); General AI assistant (https://general-ai-wheat.vercel.app); S.Studio workspace app.
 
 LANGUAGES:
-- English – Native/Bilingual
-- German – B1 Intermediate
-- Akan – Native
-
-PERSONAL ATTRIBUTES:
-- Height: 184cm
-- Natural talents: Creativity in drawing, naturally soothing singing voice
-- Personality: Quiet, observant, curious (actively learning new skills), empathetic, reserved but friendly
+- English: Native/Bilingual
+- German: B1
+- Akan: Native
 `;
 
 // Enhanced pattern matching with fuzzy logic and semantic similarity
@@ -685,8 +676,8 @@ ${cvData}
     ])) {
       confidence = 1;
       response = isGerman
-        ? "**Samuels Portfolio-Highlights mit Links:**\n\n**Portfolio-Website:** https://vs-code-port1.vercel.app\n\n🎓 **E-Learning & Microlearning (Primärfokus):**\n• **Say It Well, Hear It Well: Feedback at Work** – Eigenes SCORM-Microlearning zu Feedback, mit EN/DE-Umschaltung, Live-KI-Übung und Assessment\n   🔗 https://say-it-well-hear-it-well.vercel.app/\n• **AI Literacy for Non-Technical Employees (Interactive Video)** – KI für Alltagsaufgaben und menschliche Prüfung\n   🔗 https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db\n• **SAM for Instructional Designers** – Microlearning: Maya wandelt eine Datenschutz-Präsentation mit SAM in E-Learning um\n   🔗 https://elaborate-meringue-bc0054.netlify.app/#/\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise & Synthesia\n   🔗 https://charming-sprinkles-d9df51.netlify.app/\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise\n   🔗 https://spectacular-dango-d6bec1.netlify.app/#/\n\n🏭 **Produkt- & Vertriebstrainings (Dräger, auf Anfrage):** Fundamentals of Controllers | X-am 2800/5800 | Medical Vacuum Systems\n\n📚 **Wissensdatenbanken (ADDIE):** LLMs & Nachhaltigkeit | Klimawandel-Minderung (Notion)\n\n📄 **Technical Writing:** Welth Health Platform (DITA) – https://github.com/Samuelsen1/Tech-Writing-Samples\n\n🤖 **KI:** General – https://general-ai-wheat.vercel.app"
-        : "**Samuel's Portfolio Highlights with Links:**\n\n**Portfolio Website:** https://vs-code-port1.vercel.app\n\n🎓 **E-Learning & Microlearning (Primary Focus):**\n• **Say It Well, Hear It Well: Feedback at Work** – Custom-authored SCORM microlearning on feedback, with switchable English/German, live AI practice, and a final assessment\n   🔗 https://say-it-well-hear-it-well.vercel.app/\n• **AI Literacy for Non-Technical Employees (Interactive Video)** – Workplace AI tasks and human review\n   🔗 https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db\n• **SAM for Instructional Designers** – Microlearning: Maya turns a data-privacy deck into e-learning with SAM\n   🔗 https://elaborate-meringue-bc0054.netlify.app/#/\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise & Synthesia\n   🔗 https://charming-sprinkles-d9df51.netlify.app/\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise\n   🔗 https://spectacular-dango-d6bec1.netlify.app/#/\n\n🏭 **Product & Sales Training (Dräger, on request):** Fundamentals of Controllers | X-am 2800/5800 | Medical Vacuum Systems\n\n📚 **Knowledge Bases (ADDIE):** LLMs & sustainability | climate mitigation (Notion)\n\n📄 **Technical Writing:** Welth Health Platform (DITA) – https://github.com/Samuelsen1/Tech-Writing-Samples\n\n🤖 **AI:** General – https://general-ai-wheat.vercel.app";
+        ? "**Samuels Portfolio-Highlights mit Links:**\n\n**Portfolio-Website:** https://vs-code-port1.vercel.app\n\n🎓 **E-Learning & Microlearning (Primärfokus):**\n• **Say It Well, Hear It Well: Feedback at Work** – Eigenes SCORM-Video zu Feedback am Arbeitsplatz, mit EN/DE-Umschaltung und Live-KI-Funktion\n   🔗 https://say-it-well-hear-it-well.vercel.app/\n• **AI Literacy for Non-Technical Employees** – Articulate Rise, interaktives Video zu KI bei Arbeitsaufgaben und menschlicher Prüfung\n   🔗 https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db\n• **SAM for Instructional Designers** – Articulate Rise, Szenario-Modul zu SAM-Phasen\n   🔗 https://elaborate-meringue-bc0054.netlify.app/#/\n• **Writing Clear Business Email** – Interaktiver Moodle-Kurs zu professionellem E-Mail-Schreiben mit H5P\n   🔗 https://samuel-opoku.moodlecloud.com/course/view.php?id=11\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise | Phishing, Passwörter, MFA, Datenumgang, Meldewege\n   🔗 https://charming-sprinkles-d9df51.netlify.app/\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise | Ursachen, Auswirkungen und Handlungen\n   🔗 https://spectacular-dango-d6bec1.netlify.app/#/"
+        : "**Samuel's Portfolio Highlights with Links:**\n\n**Portfolio Website:** https://vs-code-port1.vercel.app\n\n🎓 **E-Learning & Microlearning (Primary Focus):**\n• **Say It Well, Hear It Well: Feedback at Work** – Custom SCORM interactive video on workplace feedback, with EN/DE language switch and a live AI feature\n   🔗 https://say-it-well-hear-it-well.vercel.app/\n• **AI Literacy for Non-Technical Employees** – Articulate Rise interactive video on using AI for work tasks and reviewing outputs with human judgment\n   🔗 https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db\n• **SAM for Instructional Designers** – Articulate Rise scenario-based module applying SAM phases to turn a slide deck into e-learning\n   🔗 https://elaborate-meringue-bc0054.netlify.app/#/\n• **Writing Clear Business Email** – Interactive Moodle course on professional email writing with H5P activities\n   🔗 https://samuel-opoku.moodlecloud.com/course/view.php?id=11\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise | Phishing, passwords, MFA, data handling, incident reporting\n   🔗 https://charming-sprinkles-d9df51.netlify.app/\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise | Causes, impacts, and actions for individuals, organisations, and citizens\n   🔗 https://spectacular-dango-d6bec1.netlify.app/#/";
     }
     
     // Digital Learning specific (high priority)
@@ -742,8 +733,8 @@ ${cvData}
     ])) {
       confidence = 1;
       response = isGerman
-        ? "**Samuels Berufserfahrung im Überblick:**\n\n🎯 **Aktuell (seit August 2026):**\n**Instructional Designer (Freelance)** bei **Node Center for Curatorial Studies**, Berlin\n• Übersetzt Fachinput in strukturierte, lernfreundliche Inhalte für spezialisierte, nicht-technische Zielgruppen\n• Konzipiert und entwickelt E-Learning-Module in Articulate Rise für Museum- und Kuratoren-Teams\n• Steuert iterative Stakeholder-Review-Zyklen\n\n🏭 **Zuletzt (Feb–Juli 2026):**\n**E-Learning Developer (Praktikant)** bei **Dräger, Lübeck**\n• Produzierte und schnitt Lehrvideos (Premiere Pro) für globale Produktschulungen\n• E-Learning-Inhalte in Articulate Rise (Corporate Identity)\n• Mehrsprachige E-Learning-Versionen mit KI\n\n📚 **Juni–Nov 2025:** **Digital Learning Designer (Praktikant)** bei **Tanz der Kulturen e.V., Hamburg**. 25+ Figma-Assets, 50+ Ressourcen, 300+ Seiten lokalisiert\n\n👨‍🏫 **Früher:** Englischunterricht (NSS 2023, GES 2021)\n\n**Status:** Instructional Designer (Freelance) bei Node Center. Praktika abgeschlossen. Master abgeschlossen März 2026."
-        : "**Samuel's Professional Experience Overview:**\n\n🎯 **Current (August 2026 – Present):**\n**Instructional Designer (Freelance)** at **Node Center for Curatorial Studies**, Berlin\n• Translates subject-matter input into structured, learner-friendly content for specialist, non-technical audiences\n• Designs and develops e-learning modules in Articulate Rise for museum and curatorial staff\n• Manages iterative stakeholder review cycles, refining tone, structure, and visual design\n\n🏭 **Recent (February – July 2026):**\n**E-Learning Developer (Intern)** at **Dräger, Lübeck**\n• Produced and edited instructional videos (Adobe Premiere Pro) for global product training\n• Built and transferred e-learning into Articulate Rise; restructured PowerPoint to Corporate Identity standards\n• AI-powered multilingual e-learning versions\n\n📚 **June – November 2025:** **Digital Learning Designer (Intern)** at **Tanz der Kulturen e.V., Hamburg**. 25+ Figma assets, 50+ curated resources, 300+ pages localized DE→EN\n\n👨‍🏫 **Earlier:** English teaching at Ghana National Service Scheme (2023) and Ghana Education Service (2021)\n\n**Status:** Instructional Designer (Freelance) at Node Center. Internships completed. Master's completed March 2026."
+        ? "**Samuels Berufserfahrung im Überblick:**\n\n🎯 **Aktuell (seit August 2026):**\n**Instructional Designer (Freelance)** bei **Node Center for Curatorial Studies**, Berlin\n• Entwickelte 10+ Microlearning-Module (je etwa 15 Minuten) in Articulate Rise für kuratorische Teams\n• Wertet Aufnahmen, Transkripte und Präsentationen aus und baut strukturierte Module mit klaren Outcomes\n• Erstellt szenariobasierte Aktivitäten, Wissenschecks und individuelle Interaktionen mit Prompt-Coding\n• Prüft Inhalte gegen Quellen und führt iterative Reviews mit Direktion und Fachexpert:innen\n\n🏭 **Zuletzt (Feb–Juli 2026):**\n**E-Learning Developer (Praktikant)** bei **Dräger, Lübeck**\n• 14 Projekte in 6 Monaten, davon 7 E-Learning-Module mit Video (Articulate Rise, Premiere Pro)\n• Storyboards für 2 PowerPoint-Schulungen nach Corporate Identity\n• 5 Lehrvideo-Drehs dokumentiert; mehrsprachige E-Learning-Versionen mit KI\n\n📚 **Juni–Nov 2025:** **Digital Learning Designer (Praktikant)** bei **Tanz der Kulturen e.V., Hamburg**. 25+ Figma-Assets, 50+ Ressourcen, 300+ Seiten lokalisiert\n\n👨‍🏫 **Jan–Okt 2023:** Englischlehrer & Verwaltungsassistent, Ghana National Service Scheme, Kumasi\n\n**Status:** Instructional Designer (Freelance) bei Node Center. Praktika abgeschlossen. Master abgeschlossen März 2026."
+        : "**Samuel's Professional Experience Overview:**\n\n🎯 **Current (August 2026 – Present):**\n**Instructional Designer (Freelance)** at **Node Center for Curatorial Studies**, Berlin\n• Designed and developed 10+ microlearning modules (about 15 minutes each) in Articulate Rise for curatorial staff\n• Reviews recordings, transcripts, and presentations to build structured modules with clear outcomes and aligned assessments\n• Builds scenario-based activities, knowledge checks, infographics, checklists, and custom interactions with AI-assisted prompt coding\n• Verifies content against source materials and runs iterative reviews with the Director and SMEs\n\n🏭 **Recent (February – July 2026):**\n**E-Learning Developer (Intern)** at **Dräger, Lübeck**\n• Delivered 14 projects in 6 months, 7 of them e-learning modules with video (Articulate Rise, Premiere Pro)\n• Storyboarded 2 PowerPoint trainings to Corporate Identity standards\n• Documented 5 instructional video shoots; produced multilingual e-learning with AI translation tools\n\n📚 **June – November 2025:** **Digital Learning Designer (Intern)** at **Tanz der Kulturen e.V., Hamburg**. 25+ Figma assets, 50+ curated resources, 300+ pages localized DE→EN\n\n👨‍🏫 **Jan – Oct 2023:** English Language Teacher & Administrative Assistant, Ghana National Service Scheme, Kumasi\n\n**Status:** Instructional Designer (Freelance) at Node Center. Internships completed. Master's completed March 2026."
     }
     
     // Skills (general)
@@ -762,8 +753,8 @@ ${cvData}
     ])) {
       confidence = 1;
       response = isGerman
-        ? "**Samuels Ausbildung:**\n\n🎓 **Master in North American Studies (Medienwissenschaften)**\nPhilipps-Universität Marburg, Deutschland (Oktober 2023 – März 2026, abgeschlossen, Note 2,3)\n\n**Relevante Kurse:**\n• Medien, Visuelle Kunst\n• Wissenschaftliches Schreiben für Forschung\n• Umstrittene Nachhaltigkeit\n\n**Masterarbeit:**\n'KI als Reflexion: Mensch-Technologie-Beziehungen in digitalen Narrativen'\n\n**Fokus:** Analyse der Wechselwirkung zwischen Mensch und Technologie in digitalen Medien und Narrativen.\n\n---\n\n🎓 **Bachelor of Education in Englischer Sprache**\nUniversity of Cape Coast, Ghana (Oktober 2018 – Oktober 2022)\n**Abschluss:** CGPA 3.6/4.0 (≈ Deutsche Note 1.4 – Sehr gut)\n\n**Relevante Kurse:**\n• Pädagogische Psychologie\n• Lehrplanstudien (Curriculum Studies)\n• Bewertung & Evaluation (Assessment & Evaluation)\n• Erziehung von Personen mit vielfältigen Lernbedürfnissen\n• Forschungsmethoden in der Bildung\n• Bildungsstatistik\n• Sprachwissenschaften & Linguistik\n• Semantik & Übersetzung\n• Englisch in mehrsprachigen Kontexten\n\n**Pädagogischer Hintergrund:** Samuel's Bachelor-Abschluss in Englischer Bildung bildet die Grundlage für seine Instruktionsdesign-Expertise und Unterrichtserfahrung.\n\n**Kontinuierliche Weiterbildung:** Samuel hält seine Fähigkeiten durch aktuelle Zertifizierungen in Digital Learning Design und Technical Writing auf dem neuesten Stand."
-        : "**Samuel's Education:**\n\n🎓 **Master's in North American Studies (Media Studies)**\nPhilipps-Universität Marburg, Germany (October 2023 – March 2026, completed, grade 2.3)\n\n**Relevant Courses:**\n• Media, Visual Art\n• Writing for Research\n• Contested Sustainability\n\n**Master's Thesis:**\n'AI as Reflection: Human-Technology Relationships in Digital Narratives'\n\n**Focus:** Analysis of the interplay between humans and technology in digital media and narratives.\n\n---\n\n🎓 **Bachelor of Education in English Language**\nUniversity of Cape Coast, Ghana (October 2018 – October 2022)\n**Degree:** CGPA 3.6/4.0 (≈ German 1.4 – Excellent)\n\n**Relevant Courses:**\n• Educational Psychology\n• Curriculum Studies\n• Assessment & Evaluation\n• Educating Individuals with Diverse Learning Needs\n• Research Methods in Education\n• Educational Statistics\n• Language & Linguistics\n• Semantics & Translation\n• English in Multilingual Contexts\n\n**Educational Foundation:** Samuel's Bachelor's degree in English Education forms the foundation for his instructional design expertise and teaching experience.\n\n**Continuous Learning:** Samuel keeps his skills current with recent certifications in Digital Learning Design and Technical Writing.";
+        ? "**Samuels Ausbildung:**\n\n🎓 **Master in North American Studies (Medienwissenschaften)**\nPhilipps-Universität Marburg, Deutschland (Oktober 2023 – März 2026, Note: Gut)\n\n**Masterarbeit:**\n'KI als Reflexion: Mensch-Technologie-Beziehungen in digitalen Narrativen'\n\n---\n\n🎓 **Bachelor of Education in Englischer Sprache**\nUniversity of Cape Coast, Ghana (Oktober 2018 – Oktober 2022)\n**Note:** First Class Honours\n\n**Bachelorarbeit:**\n'The Box-Part-Letter Method: A Structured Approach to Handwriting Instruction'\n\n**Zertifizierungen:** Instructional Design Foundations & Applications (University of Illinois Urbana-Champaign, Aug 2025); Technical Writing Course (Board Infinity, Apr 2025)"
+        : "**Samuel's Education:**\n\n🎓 **Master's in North American Studies (Media Studies)**\nPhilipps-Universität Marburg, Germany (October 2023 – March 2026, Grade: Gut)\n\n**Master's Thesis:**\n'AI as Reflection: Human-Technology Relationships in Digital Narratives'\n\n---\n\n🎓 **Bachelor of Education in English Language**\nUniversity of Cape Coast, Ghana (October 2018 – October 2022)\n**Grade:** First Class Honours\n\n**Bachelor's Thesis:**\n'The Box-Part-Letter Method: A Structured Approach to Handwriting Instruction'\n\n**Certifications:** Instructional Design Foundations & Applications (University of Illinois Urbana-Champaign, Aug 2025); Technical Writing Course (Board Infinity, Apr 2025)";
     }
     
     // Portfolio/Projects (general overview – only when user is NOT explicitly asking for links)
@@ -777,8 +768,8 @@ ${cvData}
     ) {
       confidence = 1;
       response = isGerman
-        ? "**Samuels Portfolio-Highlights:**\n\n🎓 **E-Learning & Microlearning:**\n• **Say It Well, Hear It Well: Feedback at Work** – SCORM-Microlearning mit EN/DE, Live-KI und Assessment\n• **AI Literacy for Non-Technical Employees** – interaktives Video\n• **SAM for Instructional Designers** – Microlearning\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise & Synthesia\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise\n\n🏭 **Dräger-Schulungen (auf Anfrage):** Fundamentals of Controllers | X-am 2800/5800 | Medical Vacuum Systems\n\n📚 **Wissensdatenbanken (Notion):** LLMs & Nachhaltigkeit | Klimawandel-Minderung\n\n📄 **Technical Writing:** Welth Health Platform (DITA) – GitHub Tech-Writing-Samples\n\n🌐 **Web & KI:** Portfolio-Website (EN/DE) | General KI-Assistent"
-        : "**Samuel's Portfolio Highlights:**\n\n🎓 **E-Learning & Microlearning:**\n• **Say It Well, Hear It Well: Feedback at Work** – SCORM microlearning with EN/DE, live AI practice, and assessment\n• **AI Literacy for Non-Technical Employees** – interactive video\n• **SAM for Instructional Designers** – microlearning\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise & Synthesia\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise\n\n🏭 **Dräger training (on request):** Fundamentals of Controllers | X-am 2800/5800 | Medical Vacuum Systems\n\n📚 **Knowledge bases (Notion):** LLMs & sustainability | climate mitigation\n\n📄 **Technical writing:** Welth Health Platform (DITA) – GitHub Tech-Writing-Samples\n\n🌐 **Web & AI:** Portfolio site (EN/DE) | General AI assistant";
+        ? "**Samuels Portfolio-Highlights:**\n\n🎓 **E-Learning & Microlearning:**\n• **Say It Well, Hear It Well: Feedback at Work** – Custom SCORM, EN/DE-Umschaltung, Live-KI\n• **AI Literacy for Non-Technical Employees** – Articulate Rise, interaktives Video\n• **SAM for Instructional Designers** – Articulate Rise, szenariobasiert\n• **Writing Clear Business Email** – Moodle-Kurs mit H5P\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise"
+        : "**Samuel's Portfolio Highlights:**\n\n🎓 **E-Learning & Microlearning:**\n• **Say It Well, Hear It Well: Feedback at Work** – Custom SCORM, EN/DE language switch, live AI feature\n• **AI Literacy for Non-Technical Employees** – Articulate Rise interactive video\n• **SAM for Instructional Designers** – Articulate Rise scenario-based module\n• **Writing Clear Business Email** – Moodle course with H5P activities\n• **Cybersecurity Essentials for Every Employee** – Articulate Rise\n• **Combating Climate Change: A Collective Responsibility** – Articulate Rise";
     }
     
     // Tools/Software
@@ -787,8 +778,8 @@ ${cvData}
     ])) {
       confidence = 1;
       response = isGerman
-        ? "**Samuels Werkzeuge & Technologien:**\n\n🎓 **E-Learning & LMS:**\n• **Articulate 360** – Storyline (interaktive Module), Rise (responsive Kurse)\n• **Moodle** – LMS-Administration und Kursverwaltung\n• **SCORM** – Verpackung und Standards für Lernmodule\n\n🎨 **Design & Multimedia:**\n• **Adobe Premiere Pro** – Videoerstellung, -bearbeitung und -produktion\n• **Adobe Photoshop** – Infografiken, Poster, Flyer, Bildbearbeitung\n• **Adobe InDesign** – Layout-Design für Dokumente und Materialien\n• **Figma** – UI/UX-Design und Prototyping\n\n📝 **Dokumentation & Content-Management:**\n• **Notion** – Wissensdatenbanken und strukturierte Content-Systeme\n• **Google Workspace** – Kollaborative Dokumentation\n• **Microsoft 365** – Dokumentenverwaltung\n• **Markdown, HTML, CSS** – Web-Dokumentation und Formatierung\n\n💻 **Entwicklung & Versionierung:**\n• **GitHub** – Versionskontrolle und Code-Management\n• **VS Code** – Entwicklungsumgebung\n• **Vercel** – Web-Deployment und Hosting\n• **Web-Technologien** – Moderne Web-Entwicklung\n\n**Lernbereitschaft:** Samuel erkundet kontinuierlich neue Tools und Technologien, um seine Fähigkeiten zu erweitern!"
-        : "**Samuel's Tools & Technologies:**\n\n🎓 **E-Learning & LMS:**\n• **Articulate 360** – Storyline (interactive modules), Rise (responsive courses)\n• **Moodle** – LMS administration and course management\n• **SCORM** – Packaging and standards for learning modules\n\n🎨 **Design & Multimedia:**\n• **Adobe Premiere Pro** – Video creation, editing, and production\n• **Adobe Photoshop** – Infographics, posters, flyers, image editing\n• **Adobe InDesign** – Layout design for documents and materials\n• **Figma** – UI/UX design and prototyping\n\n📝 **Documentation & Content Management:**\n• **Notion** – Knowledge bases and structured content systems\n• **Google Workspace** – Collaborative documentation\n• **Microsoft 365** – Document management\n• **Markdown, HTML, CSS** – Web documentation and formatting\n\n💻 **Development & Versioning:**\n• **GitHub** – Version control and code management\n• **VS Code** – Development environment\n• **Vercel** – Web deployment and hosting\n• **Web Technologies** – Modern web development\n\n**Learning Mindset:** Samuel continuously explores new tools and technologies to expand his capabilities!";
+        ? "**Samuels Werkzeuge & Technologien:**\n\n🎓 **E-Learning & LMS:**\n• **Articulate 360** – Storyline (interaktive Module), Rise (responsive Kurse)\n• **Moodle** – LMS-Administration und Kursverwaltung\n• **SCORM** – Verpackung und Standards für Lernmodule\n\n🎨 **Design & Multimedia:**\n• **Adobe Premiere Pro** – Videoerstellung, -bearbeitung und -produktion\n• **Adobe Photoshop** – Infografiken, Poster, Flyer, Bildbearbeitung\n• **Adobe InDesign** – Layout-Design für Dokumente und Materialien\n• **Figma** – UI/UX-Design und Prototyping\n\n📝 **Dokumentation & Content-Management:**\n• **Notion** – Wissensdatenbanken und strukturierte Content-Systeme\n• **Google Workspace** – Kollaborative Dokumentation\n• **Microsoft 365** – Dokumentenverwaltung\n• **Markdown, HTML, CSS** – Web-Dokumentation und Formatierung\n\n💻 **Entwicklung & Versionierung:**\n• **GitHub** – Versionskontrolle\n• **Cursor, Copilot, Claude** – KI-gestütztes Coding und Review\n• **HTML, CSS, Markdown** – Web und Dokumentation\n\n**Lernbereitschaft:** Samuel erkundet kontinuierlich neue Tools und Technologien, um seine Fähigkeiten zu erweitern!"
+        : "**Samuel's Tools & Technologies:**\n\n🎓 **E-Learning & LMS:**\n• **Articulate 360** – Storyline (interactive modules), Rise (responsive courses)\n• **Moodle** – LMS administration and course management\n• **SCORM** – Packaging and standards for learning modules\n\n🎨 **Design & Multimedia:**\n• **Adobe Premiere Pro** – Video creation, editing, and production\n• **Adobe Photoshop** – Infographics, posters, flyers, image editing\n• **Adobe InDesign** – Layout design for documents and materials\n• **Figma** – UI/UX design and prototyping\n\n📝 **Documentation & Content Management:**\n• **Notion** – Knowledge bases and structured content systems\n• **Google Workspace** – Collaborative documentation\n• **Microsoft 365** – Document management\n• **Markdown, HTML, CSS** – Web documentation and formatting\n\n💻 **Development & Versioning:**\n• **GitHub** – Version control\n• **Cursor, Copilot, Claude** – AI-assisted coding and review\n• **HTML, CSS, Markdown** – Web and documentation\n\n**Learning Mindset:** Samuel continuously explores new tools and technologies to expand his capabilities!";
     }
     
     // Certifications
@@ -797,8 +788,8 @@ ${cvData}
     ])) {
       confidence = 1;
       response = isGerman
-        ? "**Samuels Zertifizierungen & Weiterbildung:**\n\n📜 **Instructional Design Foundations & Applications**\nUniversity of Illinois Urbana-Champaign (14. Aug 2025)\n\n📜 **Technical Writing Course**\nBoard Infinity (2. Apr 2025)\n\n📜 **EF SET English Certificate**\nC1 Advanced (67/100) (10. Feb 2025)\n\n**Hinweis:** Zertifikate decken Instructional Design, technische Kommunikation und Englischniveau ab."
-        : "**Samuel's Certifications & Training:**\n\n📜 **Instructional Design Foundations & Applications**\nUniversity of Illinois Urbana-Champaign (Aug 14, 2025)\n\n📜 **Technical Writing Course**\nBoard Infinity (April 2, 2025)\n\n📜 **EF SET English Certificate**\nC1 Advanced (67/100) (Feb 10, 2025)\n\n**Note:** Credentials cover instructional design, technical communication, and English proficiency.";
+        ? "**Samuels Zertifizierungen & Weiterbildung:**\n\n📜 **Instructional Design Foundations & Applications**\nUniversity of Illinois Urbana-Champaign (14. Aug 2025)\n\n📜 **Technical Writing Course**\nBoard Infinity (2. Apr 2025)"
+        : "**Samuel's Certifications & Training:**\n\n📜 **Instructional Design Foundations & Applications**\nUniversity of Illinois Urbana-Champaign (Aug 14, 2025)\n\n📜 **Technical Writing Course**\nBoard Infinity (April 2, 2025)";
     }
     
     // Languages

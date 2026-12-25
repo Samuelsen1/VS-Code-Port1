@@ -1,8 +1,12 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Send, X } from 'lucide-react';
 import { useLanguage } from '../lib/LanguageContext';
+
+const INTRO_KEY = 'portfolio-ai-intro-seen';
+const INTRO_MS = 8000;
+const INTRO_COLLAPSE_MS = 280;
 
 function sanitizeHtml(html) {
   if (typeof html !== 'string') return '';
@@ -24,14 +28,30 @@ function formatMessage(text) {
   return sanitizeHtml(formatted);
 }
 
+function prefersReducedMotion() {
+  return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function markIntroSeen() {
+  try {
+    localStorage.setItem(INTRO_KEY, '1');
+  } catch {
+    // Ignore private-mode storage failures; greeting still dismisses for this visit.
+  }
+}
+
 export default function ChatWidget() {
-  const { language, t } = useLanguage();
+  const { language, t, ready } = useLanguage();
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const [messages, setMessages] = useState([]);
+  const [introVisible, setIntroVisible] = useState(false);
+  const [introLeaving, setIntroLeaving] = useState(false);
   const endRef = useRef(null);
   const inputRef = useRef(null);
+  const introTimerRef = useRef(null);
+  const introCollapseRef = useRef(null);
 
   useEffect(() => {
     if (open && messages.length === 0) {
@@ -46,6 +66,57 @@ export default function ChatWidget() {
   useEffect(() => {
     if (open) setTimeout(() => inputRef.current?.focus(), 120);
   }, [open]);
+
+  const hideIntro = useCallback((persist) => {
+    if (introTimerRef.current) {
+      clearTimeout(introTimerRef.current);
+      introTimerRef.current = null;
+    }
+    if (persist) markIntroSeen();
+    if (prefersReducedMotion()) {
+      setIntroLeaving(false);
+      setIntroVisible(false);
+      return;
+    }
+    setIntroLeaving(true);
+    if (introCollapseRef.current) clearTimeout(introCollapseRef.current);
+    introCollapseRef.current = setTimeout(() => {
+      setIntroVisible(false);
+      setIntroLeaving(false);
+      introCollapseRef.current = null;
+    }, INTRO_COLLAPSE_MS);
+  }, []);
+
+  useEffect(() => {
+    if (!ready) return undefined;
+    let seen = false;
+    try {
+      seen = localStorage.getItem(INTRO_KEY) === '1';
+    } catch {
+      seen = false;
+    }
+    if (seen) return undefined;
+    markIntroSeen();
+    setIntroVisible(true);
+    introTimerRef.current = setTimeout(() => hideIntro(true), INTRO_MS);
+    return () => {
+      if (introTimerRef.current) clearTimeout(introTimerRef.current);
+      if (introCollapseRef.current) clearTimeout(introCollapseRef.current);
+    };
+  }, [ready, hideIntro]);
+
+  useEffect(() => {
+    if (!introVisible) return undefined;
+    const onKey = (event) => {
+      if (event.key === 'Escape') hideIntro(true);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [introVisible, hideIntro]);
+
+  useEffect(() => {
+    if (open && introVisible) hideIntro(true);
+  }, [open, introVisible, hideIntro]);
 
   const send = async (e) => {
     e?.preventDefault?.();
@@ -84,11 +155,31 @@ export default function ChatWidget() {
 
   return (
     <>
+      {introVisible && !open && (
+        <div
+          className={`chat-intro ${introLeaving ? 'is-leaving' : ''}`}
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <p>{t.chat.intro}</p>
+          <button
+            type="button"
+            className="chat-intro-dismiss"
+            onClick={() => hideIntro(true)}
+            aria-label={t.chat.introDismiss}
+          >
+            <X className="w-3.5 h-3.5" aria-hidden="true" />
+          </button>
+        </div>
+      )}
+
       <button
         type="button"
         className={`chat-fab ${open ? 'chat-fab-open' : ''}`}
         onClick={() => setOpen((v) => !v)}
         aria-label={t.chat.open}
+        aria-expanded={open}
       >
         {open ? (
           <X className="w-5 h-5" />
