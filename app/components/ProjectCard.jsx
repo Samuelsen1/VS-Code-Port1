@@ -25,16 +25,35 @@ export default function ProjectCard({ project, index = 0, large = false }) {
       className={`project-card group ${large ? 'project-card-large' : ''} ${project.comingSoon ? 'project-card-soon' : ''} ${hasStoryboard ? 'project-card-split' : ''}`}
       style={{ animationDelay: `${index * 60}ms` }}
     >
-      <div className="project-card-media">
-        <img
-          src={project.image}
-          alt={project.title[language]}
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="project-card-veil" />
-        <span className="project-card-badge">{project.subtitle[language]}</span>
-      </div>
+      {hasStoryboard ? (
+        <a
+          href={project.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="project-card-media project-card-media-link"
+          aria-label={`${t.openProject}: ${project.title[language]}`}
+        >
+          <img
+            src={project.image}
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="project-card-veil" />
+          <span className="project-card-badge">{project.subtitle[language]}</span>
+        </a>
+      ) : (
+        <div className="project-card-media">
+          <img
+            src={project.image}
+            alt={project.title[language]}
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="project-card-veil" />
+          <span className="project-card-badge">{project.subtitle[language]}</span>
+        </div>
+      )}
       <div className="project-card-body">
         <h3>{project.title[language]}</h3>
         <p>{project.description[language]}</p>
