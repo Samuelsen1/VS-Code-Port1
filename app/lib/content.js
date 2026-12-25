@@ -48,6 +48,7 @@ export const copy = {
       filterAll: 'All',
       open: 'Open',
       request: 'Available on request',
+      comingSoon: 'Coming soon',
       tools: 'Tools',
     },
     experiencePage: {
@@ -116,6 +117,7 @@ export const copy = {
       filterAll: 'Alle',
       open: 'Öffnen',
       request: 'Auf Anfrage',
+      comingSoon: 'Demnächst',
       tools: 'Tools',
     },
     experiencePage: {
@@ -277,6 +279,27 @@ export const projects = [
     },
     link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
     image: '/images/proj-sam.jpg',
+  },
+{
+    id: 'safety-walk',
+    featured: false,
+    comingSoon: true,
+    category: 'elearning',
+    title: {
+      en: 'The Safety Walk',
+      de: 'Der Sicherheitsrundgang',
+    },
+    subtitle: {
+      en: 'Coming soon',
+      de: 'Demnächst',
+    },
+    description: {
+      en: 'An Articulate Storyline course in progress. A guided walk through warehouse safety: routes, markings, and the checks people make before moving through the space.',
+      de: 'Ein Articulate-Storyline-Kurs in Arbeit. Ein geführter Rundgang durch die Lagersicherheit: Wege, Markierungen und die Prüfungen, bevor man den Raum betritt.',
+    },
+    tools: ['Articulate Storyline'],
+    link: null,
+    image: '/images/proj-safety-walk.jpg',
   },
 {
     id: 'climate',

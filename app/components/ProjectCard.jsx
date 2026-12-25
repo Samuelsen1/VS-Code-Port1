@@ -8,18 +8,19 @@ import { copy } from '../lib/content';
 export default function ProjectCard({ project, index = 0, large = false }) {
   const { language } = useLanguage();
   const t = copy[language].projectsPage;
-  const href = project.link || (project.requestOnly ? '/contact' : null);
+  const href = project.comingSoon ? null : project.link || (project.requestOnly ? '/contact' : null);
   const Wrapper = href ? (href.startsWith('/') ? Link : 'a') : 'div';
   const wrapperProps = href
     ? href.startsWith('/')
       ? { href }
       : { href, target: '_blank', rel: 'noopener noreferrer' }
     : {};
+  const cta = project.comingSoon ? t.comingSoon : project.requestOnly ? t.request : t.open;
 
   return (
     <Wrapper
       {...wrapperProps}
-      className={`project-card group ${large ? 'project-card-large' : ''}`}
+      className={`project-card group ${large ? 'project-card-large' : ''} ${project.comingSoon ? 'project-card-soon' : ''}`}
       style={{ animationDelay: `${index * 60}ms` }}
     >
       <div className="project-card-media">
@@ -40,8 +41,8 @@ export default function ProjectCard({ project, index = 0, large = false }) {
             {project.tools.slice(0, 4).join(' · ')}
           </span>
           <span className="project-card-cta">
-            {project.requestOnly ? t.request : t.open}
-            <ArrowUpRight className="w-4 h-4" />
+            {cta}
+            {!project.comingSoon && <ArrowUpRight className="w-4 h-4" />}
           </span>
         </div>
       </div>
