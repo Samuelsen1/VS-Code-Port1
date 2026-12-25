@@ -629,6 +629,67 @@ select {
   white-space: nowrap;
 }
 
+.project-card-split {
+  cursor: default;
+}
+
+.project-card-meta-split {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.7rem;
+}
+
+.project-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+}
+
+.project-card-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  width: 100%;
+  min-height: 2.35rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.project-card-btn-primary {
+  color: white;
+  background: linear-gradient(135deg, var(--azure), var(--deep));
+  box-shadow: 0 8px 18px rgba(15, 76, 129, 0.22);
+}
+
+.project-card-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 22px rgba(15, 76, 129, 0.3);
+}
+
+.project-card-btn-secondary {
+  color: var(--deep);
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--line);
+}
+
+.project-card-btn-secondary:hover {
+  transform: translateY(-1px);
+  border-color: rgba(26, 116, 184, 0.35);
+  color: var(--ocean);
+}
+
+.project-card-btn:focus-visible {
+  outline: 2px solid var(--azure);
+  outline-offset: 2px;
+}
+
 .about-section {
   background: linear-gradient(180deg, transparent, rgba(214, 232, 246, 0.45));
 }
