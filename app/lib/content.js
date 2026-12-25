@@ -47,6 +47,8 @@ export const copy = {
       desc: 'E-learning, microlearning, knowledge bases, and technical projects.',
       filterAll: 'All',
       open: 'Open',
+      viewStoryboard: 'View storyboard',
+      openProject: 'Open project',
       request: 'Available on request',
       comingSoon: 'Coming soon',
       tools: 'Tools',
@@ -116,6 +118,8 @@ export const copy = {
       desc: 'E-Learning, Microlearning, Wissensdatenbanken und technische Projekte.',
       filterAll: 'Alle',
       open: 'Öffnen',
+      viewStoryboard: 'Storyboard ansehen',
+      openProject: 'Projekt öffnen',
       request: 'Auf Anfrage',
       comingSoon: 'Demnächst',
       tools: 'Tools',
@@ -182,6 +186,7 @@ export const projects = [
       de: ['Umschaltbar EN/DE', 'Live-KI-Übung', 'Abschluss-Assessment'],
     },
     link: 'https://say-it-well-hear-it-well.vercel.app/',
+    storyboard: '/storyboards/say-it-well.pdf',
     image: '/images/proj-say-it-well.jpg?v=3',
   },
 {
@@ -206,6 +211,7 @@ export const projects = [
       de: ['Sicherheitsbewusstsein', 'Risikoreduktion', 'Modernes barrierefreies Training'],
     },
     link: 'https://charming-sprinkles-d9df51.netlify.app/',
+    storyboard: '/storyboards/cybersecurity-essentials.pdf',
     image: '/images/proj-cyber.jpg',
   },
 {
@@ -230,6 +236,7 @@ export const projects = [
       de: ['KI-Kompetenz am Arbeitsplatz', 'Interaktives Videolernen', 'Verantwortungsvoller Umgang'],
     },
     link: 'https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db',
+    storyboard: '/storyboards/ai-literacy.pdf',
     image: '/images/proj-ai-literacy.jpg',
   },
 {
@@ -254,6 +261,7 @@ export const projects = [
       de: ['Öffentlicher MoodleCloud-Kurs', 'Lektionen, Wissenscheck und Aufgabe'],
     },
     link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
+    storyboard: '/storyboards/writing-clear-business-emails.pdf',
     image: '/images/proj-moodle-course.jpg',
   },
 {
@@ -278,6 +286,7 @@ export const projects = [
       de: ['SAM in der Praxis', 'Szenario-Entscheidungen', 'Iteratives Prototyping'],
     },
     link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
+    storyboard: '/storyboards/sam-instructional-designers.pdf',
     image: '/images/proj-sam.jpg',
   },
 {
@@ -323,6 +332,7 @@ export const projects = [
       de: ['Klimabewusstsein', 'Engagement', 'Inklusives Lernen'],
     },
     link: 'https://spectacular-dango-d6bec1.netlify.app/#/',
+    storyboard: '/storyboards/combating-climate-change.pdf',
     image: '/images/proj-climate.jpg',
   },
 {
