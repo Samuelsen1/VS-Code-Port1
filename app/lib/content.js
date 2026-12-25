@@ -32,7 +32,7 @@ export const copy = {
     },
     about: {
       title: 'About',
-      body: 'I combine instructional design theory with hands-on production. Master’s in Media Studies, Bachelor’s in Education. Currently freelancing with Node Center for Curatorial Studies; previously at Dräger and Tanz der Kulturen. Builds accessible, learner-centred learning experiences across medtech and cultural sectors.',
+      body: 'Digital learning designer who builds scenario-based, video-led e-learning from storyboard to finished SCORM package. Delivered 14 projects in six months at Dräger and now develops microlearning modules for Node Center in Berlin. Works in Articulate 360, Premiere Pro, and Moodle, and holds a B.Ed. and an M.A. in Media Studies.',
     },
     metrics: {
       title: 'Impact',
@@ -74,6 +74,8 @@ export const copy = {
       send: 'Send',
       open: 'AI assistant',
       greeting: "Hi — I can answer questions about Samuel’s background, skills, and portfolio.",
+      intro: "This is an AI assistant. It can help with Samuel’s projects, experience, and contact details.",
+      introDismiss: 'Dismiss assistant greeting',
     },
   },
   de: {
@@ -98,7 +100,7 @@ export const copy = {
     },
     about: {
       title: 'Über mich',
-      body: 'Ich verbinde Instruktionsdesign-Theorie mit praxisnaher Produktion. Master in Medienwissenschaften, Bachelor in Pädagogik. Derzeit Freelance für Node Center for Curatorial Studies; zuvor bei Dräger und Tanz der Kulturen.',
+      body: 'Digital Learning Designer für szenariobasierte, videogestützte E-Learnings vom Storyboard bis zum fertigen SCORM-Paket. Lieferte in sechs Monaten 14 Projekte bei Dräger und entwickelt derzeit Microlearning-Module für Node Center in Berlin. Arbeitet mit Articulate 360, Premiere Pro und Moodle und hat einen B.Ed. sowie einen M.A. in Medienwissenschaften.',
     },
     metrics: {
       title: 'Wirkung',
@@ -140,6 +142,8 @@ export const copy = {
       send: 'Senden',
       open: 'KI-Assistent',
       greeting: 'Hallo — ich beantworte Fragen zu Samuels Hintergrund, Skills und Portfolio.',
+      intro: 'Das ist ein KI-Assistent. Er hilft bei Projekten, Erfahrung und Kontakt.',
+      introDismiss: 'Hinweis zum Assistenten schließen',
     },
   },
 };
@@ -523,22 +527,24 @@ export const projects = [
 export const experience = [
   {
     title: {
-      en: 'Instructional Designer (Freelance | Part-Time)',
-      de: 'Instructional Designer (Freelance | Teilzeit)',
+      en: 'Instructional Designer (Freelance)',
+      de: 'Instructional Designer (Freelance)',
     },
     company: 'Node Center for Curatorial Studies, Berlin',
     date: { en: 'Aug 2026 – Present', de: 'Aug 2026 – heute' },
     current: true,
     bullets: {
       en: [
-        'Turns specialist input into structured, learner-friendly content for non-technical museum audiences',
-        'Designs Articulate Rise modules, quizzes, and practice tasks aligned to objectives',
-        'Runs iterative stakeholder reviews on tone, structure, and visual design',
+        'Designed and developed 10+ microlearning modules (about 15 minutes each) in Articulate Rise for curatorial staff on specialist topics such as exhibition practice and arts funding',
+        'Reviews recordings, transcripts, and presentations, identifies topics, and adds short research to build structured modules with clear outcomes and aligned assessments',
+        'Builds scenario-based activities, knowledge checks, infographics, and checklists, plus custom interactions coded for individual courses using AI-assisted (prompt) coding',
+        'Verifies content accuracy against source materials using AI-assisted proofreading, and runs iterative review cycles with the Director and SMEs',
       ],
       de: [
-        'Übersetzt Fachinput in strukturierte, lernfreundliche Inhalte für nicht-technische Museums-Zielgruppen',
-        'Konzipiert Articulate-Rise-Module, Quizzes und Übungen ausgerichtet auf Lernziele',
-        'Steuert iterative Stakeholder-Reviews zu Ton, Struktur und visuellem Design',
+        'Entwickelte 10+ Microlearning-Module (je etwa 15 Minuten) in Articulate Rise für kuratorische Teams zu Fachthemen wie Ausstellungspraxis und Kunstförderung',
+        'Wertet Aufnahmen, Transkripte und Präsentationen aus, identifiziert Themen und ergänzt kurze Recherche für strukturierte Module mit klaren Outcomes und Assessments',
+        'Erstellt szenariobasierte Aktivitäten, Wissenschecks, Infografiken und Checklisten sowie individuelle Interaktionen mit KI-gestütztem Prompt-Coding',
+        'Prüft die inhaltliche Genauigkeit gegen Quellen mit KI-gestütztem Lektorat und führt iterative Reviews mit der Direktion und Fachexpert:innen durch',
       ],
     },
   },
@@ -551,14 +557,16 @@ export const experience = [
     date: { en: 'Feb 2026 – July 2026', de: 'Feb 2026 – Juli 2026' },
     bullets: {
       en: [
-        'Produced and edited instructional videos for global product training',
-        'Rebuilt PowerPoint content into Articulate Rise to Corporate Identity standards',
-        'Created multilingual e-learning versions with AI-assisted workflows',
+        'Delivered 14 projects in 6 months, 7 of them e-learning modules with video (Articulate Rise, Premiere Pro), from shoot to final cut for global medical and safety equipment training',
+        'Storyboarded 2 PowerPoint trainings, restructuring them to Corporate Identity standards and rebuilding graphs and infographics',
+        'Documented 5 instructional video shoots with subject-matter experts, structuring the content in instructional design format',
+        'Produced multilingual versions of e-learning modules with AI translation tools, matching the tool to the content type and reviewing technical accuracy',
       ],
       de: [
-        'Produzierte und schnitt Lehrvideos für globale Produktschulungen',
-        'Überführte PowerPoint-Inhalte in Articulate Rise nach Corporate Identity',
-        'Erstellte mehrsprachige E-Learning-Versionen mit KI-Workflows',
+        'Lieferte 14 Projekte in 6 Monaten, davon 7 E-Learning-Module mit Video (Articulate Rise, Premiere Pro), vom Dreh bis zum Final Cut für globale Medizin- und Sicherheitstechnik-Schulungen',
+        'Erstellte Storyboards für 2 PowerPoint-Schulungen, strukturierte sie nach Corporate Identity und baute Diagramme sowie Infografiken neu auf',
+        'Dokumentierte 5 Lehrvideo-Drehtermine mit Fachexpert:innen und strukturierte die Inhalte im Instruktionsdesign-Format',
+        'Erstellte mehrsprachige E-Learning-Versionen mit KI-Übersetzungstools und prüfte die technische Genauigkeit',
       ],
     },
     references: [
@@ -595,12 +603,10 @@ export const experience = [
     date: { en: 'Jan 2023 – Oct 2023', de: 'Jan 2023 – Okt 2023' },
     bullets: {
       en: [
-        'Designed and delivered English lessons aligned with Bloom’s Taxonomy',
-        'Managed student records, scheduling, and correspondence',
+        'Designed and delivered English lessons and managed administrative tasks, including student records, scheduling, and correspondence',
       ],
       de: [
-        'Entwarf und hielt Englischunterricht nach Bloom’s Taxonomie',
-        'Verwaltete Schülerakten, Zeitplanung und Korrespondenz',
+        'Entwarf und hielt Englischunterricht und übernahm administrative Aufgaben inkl. Schülerakten, Zeitplanung und Korrespondenz',
       ],
     },
   },
@@ -626,7 +632,7 @@ export const education = [
     },
     school: { en: 'Philipps-Universität Marburg, Germany', de: 'Philipps-Universität Marburg, Deutschland' },
     date: 'Oct 2023 – March 2026',
-    grade: { en: 'Grade: 2.3 | Gut', de: 'Note: 2,3 | Gut' },
+    grade: { en: 'Grade: Gut', de: 'Note: Gut' },
     thesis: {
       en: '“AI as Reflection: Human-Technology Relationships in Digital Narratives”',
       de: '„KI als Reflexion: Mensch-Technologie-Beziehungen in digitalen Narrativen“',
@@ -639,7 +645,7 @@ export const education = [
     },
     school: { en: 'University of Cape Coast, Ghana', de: 'Universität Cape Coast, Ghana' },
     date: 'Oct 2018 – Oct 2022',
-    grade: { en: 'Grade: 1.4 | First Class Honours', de: 'Note: 1,4 | First Class Honours' },
+    grade: { en: 'Grade: First Class Honours', de: 'Note: First Class Honours' },
     thesis: {
       en: '“The Box-Part-Letter Method: A Structured Approach to Handwriting Instruction”',
       de: '„The Box-Part-Letter Method: A Structured Approach to Handwriting Instruction“',
@@ -686,6 +692,6 @@ export const skills = [
   },
   {
     title: { en: 'Web & Workflow', de: 'Web & Workflow' },
-    items: ['HTML', 'CSS', 'Markdown', 'GitHub', 'VS Code', 'Cursor', 'Vercel'],
+    items: ['HTML', 'CSS', 'Markdown', 'GitHub', 'Cursor', 'Copilot', 'Claude'],
   },
 ];
