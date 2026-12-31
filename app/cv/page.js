@@ -102,6 +102,11 @@ export default function DigitalLearningCV() {
       eLearning: [
         {
           title:
+            'The Safety Walk: Articulate Storyline | Warehouse hazard spotting, risk rating, and first response',
+          link: 'https://safety-walk-one.vercel.app/',
+        },
+        {
+          title:
             'Cybersecurity Essentials for Every Employee: Articulate Rise | Phishing, passwords, MFA, data handling, incident reporting',
           link: 'https://charming-sprinkles-d9df51.netlify.app/',
         },
@@ -136,6 +141,11 @@ export default function DigitalLearningCV() {
         },
       ],
       eLearning: [
+        {
+          title:
+            'Der Sicherheitsrundgang: Articulate Storyline | Gefahren im Lager erkennen, Risiko einstufen und die richtige erste Maßnahme wählen',
+          link: 'https://safety-walk-one.vercel.app/',
+        },
         {
           title:
             'Cybersicherheit für alle Mitarbeitenden: Articulate Rise | Phishing, Passwörter, MFA, Datenumgang, Meldewege',

@@ -165,6 +165,30 @@ export const categories = [
 
 export const projects = [
 {
+    id: 'safety-walk',
+    featured: true,
+    category: 'elearning',
+    title: {
+      en: 'The Safety Walk',
+      de: 'Der Sicherheitsrundgang',
+    },
+    subtitle: {
+      en: 'Articulate Storyline · warehouse safety',
+      de: 'Articulate Storyline · Lagersicherheit',
+    },
+    description: {
+      en: 'A 10-minute Storyline course for warehouse teams: spot hazards, rate the risk, and choose the right first response, with a Shift Score and a short quiz.',
+      de: 'Ein 10-minütiger Storyline-Kurs für Lagerteams: Gefahren erkennen, das Risiko einstufen und die richtige erste Maßnahme wählen, mit Schicht-Score und kurzem Quiz.',
+    },
+    tools: ['Articulate Storyline', 'SCORM 1.2', 'Scenario-Based Learning', 'Vercel'],
+    results: {
+      en: ['Hazard spotting', 'Risk rating', 'Response under pressure'],
+      de: ['Gefahren erkennen', 'Risiko einstufen', 'Handeln unter Druck'],
+    },
+    link: 'https://safety-walk-one.vercel.app/',
+    image: '/images/proj-safety-walk.jpg',
+  },
+{
     id: 'say-it-well',
     featured: true,
     category: 'microlearning',
@@ -288,27 +312,6 @@ export const projects = [
     link: 'https://elaborate-meringue-bc0054.netlify.app/#/',
     storyboard: '/storyboards/sam-instructional-designers.pdf',
     image: '/images/proj-sam.jpg',
-  },
-{
-    id: 'safety-walk',
-    featured: false,
-    comingSoon: true,
-    category: 'elearning',
-    title: {
-      en: 'The Safety Walk',
-      de: 'Der Sicherheitsrundgang',
-    },
-    subtitle: {
-      en: 'Coming soon',
-      de: 'Demnächst',
-    },
-    description: {
-      en: 'An Articulate Storyline course in progress. A guided walk through warehouse safety: routes, markings, and the checks people make before moving through the space.',
-      de: 'Ein Articulate-Storyline-Kurs in Arbeit. Ein geführter Rundgang durch die Lagersicherheit: Wege, Markierungen und die Prüfungen, bevor man den Raum betritt.',
-    },
-    tools: ['Articulate Storyline'],
-    link: null,
-    image: '/images/proj-safety-walk.jpg',
   },
 {
     id: 'climate',
