@@ -186,7 +186,7 @@ export const projects = [
       de: ['Gefahren erkennen', 'Risiko einstufen', 'Handeln unter Druck'],
     },
     link: 'https://safety-walk-one.vercel.app/',
-    image: '/images/proj-safety-walk.jpg',
+    image: '/images/proj-safety-walk.jpg?v=2',
   },
 {
     id: 'say-it-well',
