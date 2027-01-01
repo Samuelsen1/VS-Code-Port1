@@ -56,7 +56,6 @@ Portfolio highlights include:
 - Microlearning (interactive video, newest): Successive Approximation Model (SAM) for Instructional Designers — https://elaborate-meringue-bc0054.netlify.app/#/
 - E-Learning: Cybersecurity Essentials for Every Employee — https://charming-sprinkles-d9df51.netlify.app/
 - E-Learning: Combating Climate Change: A Collective Responsibility — https://spectacular-dango-d6bec1.netlify.app/#/
-- Medical systems (Dräger, available upon request): Fundamentals of Controllers; Access and Control Package
 - Web CV: https://vs-code-port1.vercel.app/cv — PDF: https://vs-code-port1.vercel.app/cv.pdf
 
 When asked about Samuel Opoku:
