@@ -274,13 +274,13 @@ export const projects = [
       de: 'MoodleCloud-LMS',
     },
     description: {
-      en: 'A public Moodle course on writing clear workplace emails — subject lines, openings, one clear request, tone, and closings — with lessons, a knowledge check, and a rewrite assignment.',
-      de: 'Öffentlicher Moodle-Kurs zum Schreiben klarer Business-E-Mails — Betreffzeilen, Einstiege, eine klare Bitte, Ton und Abschlüsse — mit Lektionen, Wissenscheck und einer Überarbeitungsaufgabe.',
+      en: 'A Moodle course on writing clear workplace emails — subject lines, openings, one clear request, tone, and closings — with lessons, a knowledge check, and a rewrite assignment.',
+      de: 'Ein Moodle-Kurs zum Schreiben klarer Business-E-Mails — Betreffzeilen, Einstiege, eine klare Bitte, Ton und Abschlüsse — mit Lektionen, Wissenscheck und einer Überarbeitungsaufgabe.',
     },
     tools: ['Moodle', 'MoodleCloud', 'LMS'],
     results: {
-      en: ['Public MoodleCloud course', 'Lessons, knowledge check, and assignment'],
-      de: ['Öffentlicher MoodleCloud-Kurs', 'Lektionen, Wissenscheck und Aufgabe'],
+      en: ['MoodleCloud course', 'Lessons, knowledge check, and assignment'],
+      de: ['MoodleCloud-Kurs', 'Lektionen, Wissenscheck und Aufgabe'],
     },
     link: 'https://samuel-opoku.moodlecloud.com/course/view.php?id=11',
     storyboard: '/storyboards/writing-clear-business-emails.pdf',
