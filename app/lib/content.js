@@ -234,7 +234,7 @@ export const projects = [
     },
     link: 'https://deskflow-chi.vercel.app/',
     storyboard: '/storyboards/deskflow.pdf',
-    image: '/images/proj-deskflow.jpg',
+    image: '/images/proj-deskflow.jpg?v=2',
   },
 {
     id: 'cyber',
