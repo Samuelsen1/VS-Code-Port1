@@ -107,6 +107,11 @@ export default function DigitalLearningCV() {
         },
         {
           title:
+            'DeskFlow: Log and Resolve a Customer Ticket | Software simulation for customer support: log a ticket, set priority, write a note, and resolve or escalate',
+          link: 'https://deskflow-chi.vercel.app/',
+        },
+        {
+          title:
             'Cybersecurity Essentials for Every Employee: Articulate Rise | Phishing, passwords, MFA, data handling, incident reporting',
           link: 'https://charming-sprinkles-d9df51.netlify.app/',
         },
@@ -145,6 +150,11 @@ export default function DigitalLearningCV() {
           title:
             'Der Sicherheitsrundgang: Articulate Storyline | Gefahren im Lager erkennen, Risiko einstufen und die richtige erste Maßnahme wählen',
           link: 'https://safety-walk-one.vercel.app/',
+        },
+        {
+          title:
+            'DeskFlow: Ein Kundenticket erfassen und lösen | Softwaresimulation für den Kundensupport: Ticket erfassen, Priorität setzen, Notiz schreiben und lösen oder weitergeben',
+          link: 'https://deskflow-chi.vercel.app/',
         },
         {
           title:

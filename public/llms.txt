@@ -56,6 +56,7 @@ Current public portfolio projects (only these):
 - Say It Well, Hear It Well: Feedback at Work — https://say-it-well-hear-it-well.vercel.app/
 - AI Literacy for Non-Technical Employees — https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db
 - Successive Approximation Model (SAM) for Instructional Designers — https://elaborate-meringue-bc0054.netlify.app/#/
+- DeskFlow: Log and Resolve a Customer Ticket — https://deskflow-chi.vercel.app/
 - Writing Clear Business Emails — https://samuel-opoku.moodlecloud.com/course/view.php?id=11
 - Cybersecurity Essentials for Every Employee — https://charming-sprinkles-d9df51.netlify.app/
 - Combating Climate Change: A Collective Responsibility — https://spectacular-dango-d6bec1.netlify.app/#/
