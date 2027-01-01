@@ -187,7 +187,7 @@ export const projects = [
     },
     link: 'https://safety-walk-one.vercel.app/',
     storyboard: '/storyboards/safety-walk.pdf',
-    image: '/images/proj-safety-walk.jpg?v=2',
+    image: '/images/proj-safety-walk.jpg?v=3',
   },
 {
     id: 'say-it-well',
