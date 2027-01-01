@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../lib/LanguageContext';
-import { projects, site } from '../lib/content';
+import { featuredProjectIds, projects, site } from '../lib/content';
 import ProjectCard from './ProjectCard';
 import Reveal from './Reveal';
 
@@ -50,7 +50,9 @@ function Metric({ value, suffix, label }) {
 
 export default function HomePage() {
   const { language, t } = useLanguage();
-  const featured = projects.filter((p) => p.featured).slice(0, 5);
+  const featured = featuredProjectIds
+    .map((id) => projects.find((p) => p.id === id))
+    .filter(Boolean);
 
   return (
     <>
