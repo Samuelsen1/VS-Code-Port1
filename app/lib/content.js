@@ -212,6 +212,31 @@ export const projects = [
     image: '/images/proj-say-it-well.jpg?v=3',
   },
 {
+    id: 'deskflow',
+    featured: true,
+    category: 'elearning',
+    title: {
+      en: 'DeskFlow: Log and Resolve a Customer Ticket',
+      de: 'DeskFlow: Ein Kundenticket erfassen und lösen',
+    },
+    subtitle: {
+      en: 'Software simulation · customer support',
+      de: 'Softwaresimulation · Kundensupport',
+    },
+    description: {
+      en: 'A 12-minute simulation for new support staff: log a complete ticket, set priority, write an internal note, and resolve or escalate.',
+      de: 'Eine 12-minütige Simulation für neue Support-Mitarbeitende: ein vollständiges Ticket erfassen, die Priorität setzen, eine interne Notiz schreiben und lösen oder weitergeben.',
+    },
+    tools: ['SCORM 1.2', 'Show, try, test', 'Customer support', 'Vercel'],
+    results: {
+      en: ['Complete ticket', 'Priority and note', 'Resolve or escalate'],
+      de: ['Vollständiges Ticket', 'Priorität und Notiz', 'Lösen oder weitergeben'],
+    },
+    link: 'https://deskflow-chi.vercel.app/',
+    storyboard: '/storyboards/deskflow.pdf',
+    image: '/images/proj-deskflow.jpg',
+  },
+{
     id: 'cyber',
     featured: true,
     category: 'elearning',
@@ -260,31 +285,6 @@ export const projects = [
     link: 'https://starlit-starship-e9783b.netlify.app/#/lessons/3b02b628-fb82-441d-aca1-e3f090b709db',
     storyboard: '/storyboards/ai-literacy.pdf',
     image: '/images/proj-ai-literacy.jpg',
-  },
-{
-    id: 'deskflow',
-    featured: true,
-    category: 'elearning',
-    title: {
-      en: 'DeskFlow: Log and Resolve a Customer Ticket',
-      de: 'DeskFlow: Ein Kundenticket erfassen und lösen',
-    },
-    subtitle: {
-      en: 'Software simulation · customer support',
-      de: 'Softwaresimulation · Kundensupport',
-    },
-    description: {
-      en: 'A 12-minute simulation for new support staff: log a complete ticket, set priority, write an internal note, and resolve or escalate.',
-      de: 'Eine 12-minütige Simulation für neue Support-Mitarbeitende: ein vollständiges Ticket erfassen, die Priorität setzen, eine interne Notiz schreiben und lösen oder weitergeben.',
-    },
-    tools: ['SCORM 1.2', 'Show, try, test', 'Customer support', 'Vercel'],
-    results: {
-      en: ['Complete ticket', 'Priority and note', 'Resolve or escalate'],
-      de: ['Vollständiges Ticket', 'Priorität und Notiz', 'Lösen oder weitergeben'],
-    },
-    link: 'https://deskflow-chi.vercel.app/',
-    storyboard: '/storyboards/deskflow.pdf',
-    image: '/images/proj-deskflow.jpg',
   },
 {
     id: 'moodle-course',
@@ -385,6 +385,14 @@ export const projects = [
     link: 'https://www.notion.so/Instructional-Design-Portfolio-Opoku-Samuel-1d4f017e613b8029b616c5b6d1fd784d?source=copy_link',
     image: '/images/proj-kb-llm.jpg',
   }
+];
+
+export const featuredProjectIds = [
+  'safety-walk',
+  'say-it-well',
+  'cyber',
+  'ai-literacy',
+  'deskflow',
 ];
 
 export const experience = [
